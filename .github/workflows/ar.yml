@@ -33,7 +33,7 @@ jobs:
           plugins { id 'com.android.application' version '8.2.2' apply false }
           EOF
 
-          echo "org.gradle.jvmargs=-Xmx2048m" > gradle.properties
+          printf "org.gradle.jvmargs=-Xmx2048m\nandroid.useAndroidX=true\n" > gradle.properties
 
           cat << 'EOF' > app/build.gradle
           plugins { id 'com.android.application' }
